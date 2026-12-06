@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms eurypharynx_pelican_ingest_reentrancy_blocked
+#print axioms eurypharynx_pelican_ingest_underpaid_rejected
+#print axioms eurypharynx_pelican_ingest_zero_owner_rejected
+#print axioms eurypharynx_pelican_ingest_mint_preserves_cap
+#print axioms eurypharynx_pelican_ingest_mint_conserves_supply_diff
+end LeanVerify
